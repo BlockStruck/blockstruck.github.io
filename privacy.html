@@ -25,7 +25,7 @@
 </head>
 <body>
 <h1>BlockStruck Privacy Policy</h1>
-<p class="sub">Effective date: 11 November 2026 · Last updated: 4 December 2026</p>
+<p class="sub">Effective date: 11 November 2026 · Last updated: 8 December 2026</p>
 
 <p>BlockStruck ("the Game") is a free puzzle game for Android and iOS published by Chimuanya Obi, an individual developer in Nigeria, under the name BlockStruck ("we", "us", "our").
 This policy explains what information the Game uses, why, who receives it, how long it is kept, and the choices and rights
@@ -35,7 +35,7 @@ you have. We wrote it from what the Game actually does. If anything here is uncl
 <h3>The short version</h3>
 <ul>
   <li>You never need an account. We do not ask for your name, email address, phone number, contacts, photos, microphone, camera or precise location.</li>
-  <li>Your progress is saved on your phone. A few features (leaderboards, VS Friend races, progress backup, game statistics) use our game server, identified only by a random player ID.</li>
+  <li>Your progress is saved on your phone. Some features (leaderboards, puzzle results, VS Friend races, progress backup, game statistics) use our game server, which knows you only by a random player ID and a display name. Classic scores, puzzle results and game statistics are sent automatically when you are online.</li>
   <li>The Game is paid for by ads from Google AdMob. Google may use your device's advertising ID to show and measure ads, with your consent where the law requires it.</li>
   <li>There are no in-app purchases, and we do not sell your personal information.</li>
   <li>You can ask us to delete what our server holds about you at any time.</li>
@@ -45,7 +45,7 @@ you have. We wrote it from what the Game actually does. If anything here is uncl
 <h2>Contents</h2>
 <ol class="toc">
   <li>Who is responsible</li>
-  <li>Information kept only on your phone</li>
+  <li>Information kept on your phone</li>
   <li>Information sent to our game server</li>
   <li>Progress backup and restore codes</li>
   <li>Advertising</li>
@@ -68,13 +68,14 @@ you have. We wrote it from what the Game actually does. If anything here is uncl
 described in sections 5 and 6. You can reach us at
 <a href="mailto:blockstruck.game@gmail.com">blockstruck.game@gmail.com</a>.</p>
 
-<h2>2. Information kept only on your phone</h2>
+<h2>2. Information kept on your phone</h2>
 <p>The Game saves your progress on your device: scores and best scores, puzzle levels and stars, settings (sound, music,
 vibration, colour theme, notifications), daily missions, awards, statistics (games played, days played, streaks),
 a game in progress, the display name you choose, names you reported (so they stay hidden for you), recent VS Friend codes, and your VS Friend record (how many races you
 have won, lost or tied; no other details of those games are kept). The Game also creates a random <b>player ID</b> the
 first time you play. It is a string of letters and numbers that is not linked to your name or device.</p>
-<p>This information stays on your phone unless you use a feature in section 3 or 4. Uninstalling the Game deletes it.</p>
+<p>This information stays on your phone, except for what sections 3, 4 and 6 describe. Uninstalling the Game deletes the
+copy on your phone.</p>
 <p><b>Notifications.</b> If you allow notifications, reminders (for example a daily reward, a streak or new puzzles)
 are scheduled on your phone. The Game remembers roughly when you usually play so a reminder arrives at a sensible
 time; this stays on your phone. No push token is created and nothing about notifications is sent to us, except a
@@ -86,9 +87,21 @@ HTTPS connection. The server receives only the following.</p>
 <div class="scroll"><table>
   <tr><th>Feature</th><th>What is sent</th><th>Why</th><th>How long it is kept</th></tr>
   <tr><td>Leaderboards</td>
-      <td>Player ID, the display name you choose, your score, the game mode, and the list of moves you made in that game</td>
+      <td>Player ID, your display name, your score, the game mode, and the list of moves you made in that game. Every finished Classic game with a score is sent automatically when you are online; a score made offline is sent the next time you are online.</td>
       <td>To rank scores and check each score is real by replaying the moves (anti-cheating)</td>
       <td>Daily boards 3 days, weekly boards 16 days, all-time board until you ask us to remove it. Move lists are not stored after the check; a fingerprint of each game is kept 60 days to stop duplicates.</td></tr>
+  <tr><td>Display name</td>
+      <td>Player ID and the name you choose. If you have not chosen one, you appear under a made-up name such as "Player1234".</td>
+      <td>To show who a score belongs to, and to make sure no two players have the same name</td>
+      <td>Until you change it or ask us to delete it. The name is held for you for up to 10 years; we cannot promise that you will always keep it (see our <a href="https://blockstruck.github.io/terms.html">Terms of Use</a>).</td></tr>
+  <tr><td>Puzzle levels (Brain Puzzles)</td>
+      <td>Player ID, which level you tried or beat, and the moves that beat it. The first time you open the puzzle leaderboard, the stars already on your phone may be sent too. Results are sent automatically when you are online.</td>
+      <td>To check wins by replaying the moves, rank players by stars, and show how many players beat a level</td>
+      <td>Your best stars for each level up to 10 years, and your place on the puzzle leaderboard until you ask us to remove it. Moves are not stored after the check. The number of players who tried or beat a level is kept as an estimate that cannot be turned back into player IDs.</td></tr>
+  <tr><td>Daily Brain Teaser</td>
+      <td>Player ID, that you tried or solved the puzzle of the day, and the moves that solved it. Sent automatically when you are online.</td>
+      <td>To check the solution and show how many players solved it today</td>
+      <td>3 days. Moves are not stored after the check.</td></tr>
   <tr><td>VS Friend races</td>
       <td>Player ID, display name, your live score during the race, your final score and moves, and when you joined and finished</td>
       <td>To run the race between you and your friend and check the final scores</td>
@@ -102,7 +115,7 @@ HTTPS connection. The server receives only the following.</p>
       <td>So you can restore your progress on a new phone or after reinstalling (section 4)</td>
       <td>365 days after your last backup, or until you ask us to delete it</td></tr>
   <tr><td>Game statistics</td>
-      <td>Player ID, install date, platform (Android or iOS), language setting, Game version, whether you first opened the Game from a friend's link, and gameplay events: sessions, games started and finished (mode and score), tutorial and first-game steps, rewarded and full-screen ads offered and shown, ad impressions by type (banner, full-screen, rewarded), revives, VS Friend races created, joined and finished, missions and awards, backups saved and restored, shares, rating prompts, whether you allowed notifications, and which test group you are in (see below)</td>
+      <td>Player ID, install date, platform (Android or iOS), language setting, Game version, whether you first opened the Game from a friend's link, and gameplay events: sessions, games started and finished (mode and score), puzzle levels won, lost or left, daily and weekly puzzles, hints used, tutorial and first-game steps, rewarded and full-screen ads offered and shown, ad impressions by type (banner, full-screen, rewarded), revives, VS Friend races created, joined and finished, missions and awards, backups saved and restored, shares, rating prompts, whether you allowed notifications, and which test group you are in (see below)</td>
       <td>To understand how the Game is played, fix problems, balance difficulty, measure how many players return, and plan advertising</td>
       <td>Added into daily totals. Lists of which player IDs played on a day are deleted after 35 days; daily totals after 400 days. A count of distinct player IDs is kept without expiry, as a number only.</td></tr>
   <tr><td>Sponsored messages from local businesses</td>
@@ -132,12 +145,14 @@ backup from time to time after games so it stays current.</p>
 <h2>5. Advertising</h2>
 <p>The Game is free and is paid for by ads served through <b>Google AdMob</b>: a banner during play, full-screen ads at
 natural breaks such as after a game ends (never in your first games and never in the middle of a move), and optional
-rewarded videos that you choose to watch to continue a game.</p>
+rewarded videos that you choose to watch to continue a game or get a hint.</p>
 <p>To show ads, limit how often you see them, measure them and prevent fraud, Google and its advertising partners may
 collect and use your device's advertising identifier (Android Advertising ID or Apple IDFA, where allowed), IP address,
 device model, operating system, language, approximate location derived from the IP address, and information about the
 ads you see and tap. Google may also work with other ad networks ("mediation partners") to fill ad space; they receive
-similar information for the same purposes. The list of Google's ad technology partners is at
+similar information for the same purposes. These networks can include <b>Unity Ads</b>
+(<a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">privacy policy</a>) and <b>Moloco</b>
+(<a href="https://www.moloco.com/privacy-policy">privacy policy</a>). The list of Google's ad technology partners is at
 <a href="https://support.google.com/admob/answer/9012903">support.google.com/admob/answer/9012903</a>.</p>
 <ul>
   <li><b>Consent:</b> in the EEA, the UK and Switzerland, and in US states with privacy laws, Google's consent form asks for your choice before personalised ads are shown. You can change it at any time in <b>Settings &gt; Privacy &amp; ad choices</b>. If you say no, you still see ads, but they are not personalised.</li>
@@ -149,8 +164,9 @@ similar information for the same purposes. The list of Google's ad technology pa
 <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</p>
 
 <h2>6. App statistics and crash reports (Google Firebase)</h2>
-<p>The Game may also send the gameplay events listed in section 3, together with your random player ID, to Google
-Analytics for Firebase, to help us understand how the Game is used. Firebase may also collect standard information
+<p>The Game may also send gameplay events like those listed in section 3, together with your random player ID, to Google
+Analytics for Firebase, to help us understand how the Game is used. This includes the type of each ad shown and about how
+much it earned. Firebase may also collect standard information
 such as an app instance ID, device model, operating system, Game version and approximate location derived from the IP
 address. We do not send your name or contact details to Firebase. Learn more at
 <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>.</p>
@@ -178,8 +194,8 @@ contain your name or contact details. Crash reports are kept by Firebase for 90 
 
 <h2>9. Who receives your information</h2>
 <p>We share information only with the service providers needed to run the Game: Render (server hosting), Upstash (data
-storage), Google (AdMob advertising, the consent form, Firebase statistics and crash reports) and the ad networks Google works with.
-We may also disclose information if the law requires it, to protect our rights or users' safety, or as part of a sale
+storage), Google (AdMob advertising, the consent form, Firebase statistics and crash reports) and the ad networks Google works with (section 5).
+Your display name and scores on leaderboards and in VS Friend races are visible to other players. We may also disclose information if the law requires it, to protect our rights or users' safety, or as part of a sale
 or transfer of the Game, in which case this policy continues to apply.</p>
 <p><b>We do not sell your personal information for money.</b> Under some US state laws, letting ad networks use an
 advertising ID for personalised ads can count as "selling" or "sharing". You can opt out of that at any time in
@@ -192,7 +208,7 @@ European Commission's Standard Contractual Clauses or the EU-US Data Privacy Fra
 
 <h2>11. Legal bases (Nigeria, EEA, UK and Switzerland)</h2>
 <ul>
-  <li><b>Providing the features you use</b> (leaderboards, VS Friend races, progress backup): necessary to provide the Game as you ask.</li>
+  <li><b>Providing the features you use</b> (leaderboards, display names, puzzle results, VS Friend races, progress backup): necessary to provide the Game as you ask.</li>
   <li><b>Running, protecting and improving the Game</b> (game statistics, abuse protection, sponsored message counts, non-personalised ads): our legitimate interests in operating a free, fair and working game. You can object (section 13).</li>
   <li><b>Personalised advertising</b> and storing or reading information on your device for it: your consent, collected through Google's consent form and changeable in Settings.</li>
   <li><b>Legal obligations</b>, where the law requires us to keep or disclose information.</li>
@@ -201,13 +217,14 @@ European Commission's Standard Contractual Clauses or the EU-US Data Privacy Fra
 <h2>12. How long information is kept</h2>
 <p>Each retention period is listed in section 3. In short: the information on your phone stays until you uninstall the
 Game; race data is deleted after 48 hours; backups 365 days after the last one; detailed statistics after 35 days and
-daily totals after 400 days; coded IP values within 24 hours. All-time leaderboard entries stay until you ask us to
+daily totals after 400 days; coded IP values within 24 hours. Daily Brain Teaser results are deleted after 3 days;
+your stars for each puzzle level are kept up to 10 years. All-time and puzzle leaderboard entries stay until you ask us to
 remove them. Firebase crash reports are deleted after 90 days. Google keeps advertising and other Firebase data under its own policies.</p>
 
 <h2>13. Your choices and rights</h2>
 <ul>
-  <li><b>Play privately:</b> you do not have to use leaderboards, races or backup, and the Game works offline.</li>
-  <li><b>Access, correction and deletion:</b> you can ask for a copy of what our server holds about your player ID, ask us to correct it, or ask us to delete it (including your leaderboard entries and your backup). Your player ID is shown in <b>Settings</b>; tap it to copy, and send it to us. If you have a restore code, include it so we can find your backup.</li>
+  <li><b>Play privately:</b> you do not have to choose a display name, race a friend or make a backup. Classic scores and puzzle results are sent automatically when you are online, under your random player ID. Most of the Game works offline, but Classic scores made offline are sent the next time you are online. You can ask us to remove your entries at any time.</li>
+  <li><b>Access, correction and deletion:</b> you can ask for a copy of what our server holds about your player ID, ask us to correct it, or ask us to delete it (including your leaderboard entries, display name, puzzle stars and backup). Your player ID is shown in <b>Settings</b>; tap it to copy, and send it to us. If you have a restore code, include it so we can find your backup.</li>
   <li><b>Objection and restriction:</b> you can object to our use of your information for statistics, or ask us to limit it.</li>
   <li><b>Withdraw consent:</b> change your ad choices at any time in <b>Settings &gt; Privacy &amp; ad choices</b>. This does not affect what was done before.</li>
   <li><b>US state rights:</b> depending on your state, you may have the right to know, delete and correct personal information, and to opt out of its sale or sharing for targeted ads. We will not treat you differently for using these rights.</li>
